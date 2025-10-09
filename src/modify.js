@@ -3,6 +3,7 @@ const wildlyBiasedReview = (location) => {
     console.log('THE GREATEST CITY IN THE WORLD');
     console.log('THE CITY THAT NEVER SLEEPS');
     console.log('WOW WHAT A CITY');
+    return;
   } else {
     console.log('Yea that place is cool I guess');
   }
